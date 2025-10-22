@@ -1,4 +1,10 @@
+import Hero from "./Hero.jsx";
+import Projects from "./Projects.jsx";
+
 const App = () => {
-  return <h1>Contentful Starter</h1>;
+  return <main>
+    <Hero />
+    <Projects />
+  </main>;
 };
 export default App;
